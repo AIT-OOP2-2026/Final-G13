@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+}
+.home-top {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home-bottom {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
